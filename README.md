@@ -1,10 +1,10 @@
 # Hi, I'm Hemant Gurjar 👋
 
-### Aspiring Software Developer | BCA Graduate (2026)
+### Aspiring Software Developer | BCA Student (2nd Year)
 
 I'm a software development enthusiast from India who enjoys learning programming, building practical projects, and improving problem-solving skills.
 
-- 🎓 BCA Graduate (2026)
+- 🎓 BCA Student (2nd Year)
 - 💻 Interested in software and web development
 - 🌱 Currently learning Java, Python, JavaScript, and Data Structures & Algorithms
 - 🛠️ Building projects to strengthen my development skills
